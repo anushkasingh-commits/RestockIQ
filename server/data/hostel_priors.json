@@ -1,0 +1,17 @@
+{
+  "_note": "Aggregated counts only. No individual purchase data. Values are illustrative sample figures.",
+  "HOSTEL_C": {
+    "room_group_sample": {
+      "room_members": 4,
+      "category_repeat_counts": { "household": 3, "beverages": 2, "instant_food": 2, "snacks": 1, "personal_care": 1 }
+    },
+    "hostel_top_repeat_items": [
+      { "sku_id": "maggi_4pack", "repeat_buyer_share": 0.61 },
+      { "sku_id": "cadbury_chocobakes", "repeat_buyer_share": 0.52 },
+      { "sku_id": "surf_excel_1kg", "repeat_buyer_share": 0.44 },
+      { "sku_id": "nescafe_jar", "repeat_buyer_share": 0.41 },
+      { "sku_id": "tissue_2pack", "repeat_buyer_share": 0.40 },
+      { "sku_id": "vaseline_42g", "repeat_buyer_share": 0.36 }
+    ]
+  }
+}

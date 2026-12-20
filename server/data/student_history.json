@@ -1,0 +1,16 @@
+{
+  "campus_7402": {
+    "window_days": 60,
+    "purchases": [
+      { "sku_id": "vaseline_42g", "days_ago": 29 },
+      { "sku_id": "almonds", "days_ago": 18 },
+      { "sku_id": "multivitamin_sachets", "days_ago": 58 },
+      { "sku_id": "refined_oil_500ml", "days_ago": 43 },
+      { "sku_id": "electric_kettle", "days_ago": 30 },
+      { "sku_id": "umbrella", "days_ago": 30 }
+    ],
+    "recent_signals": [
+      { "type": "order", "query": "Maybelline Colossal Kajal", "category": "eye_makeup", "sku_id": "maybelline_kajal", "days_ago": 3 }
+    ]
+  }
+}

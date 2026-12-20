@@ -1,0 +1,29 @@
+[
+  {
+    "persona_id": "returning_student",
+    "label": "Returning Student (60-Day History)",
+    "user_id": "campus_7402",
+    "has_history": true,
+    "room_linked": false,
+    "hostel_id": "HOSTEL_C",
+    "starting_cart": [ { "sku_id": "maggi_4pack", "qty": 1 }, { "sku_id": "cadbury_chocobakes", "qty": 1 } ]
+  },
+  {
+    "persona_id": "roommate_linked",
+    "label": "New User — Roommate-Linked (Tier 2)",
+    "user_id": "new_user_roommate",
+    "has_history": false,
+    "room_linked": true,
+    "hostel_id": "HOSTEL_C",
+    "starting_cart": [ { "sku_id": "maggi_4pack", "qty": 1 }, { "sku_id": "cadbury_chocobakes", "qty": 1 } ]
+  },
+  {
+    "persona_id": "hostel_fresher",
+    "label": "New Hostel Fresher — Zero History (Tier 3)",
+    "user_id": "new_fresher",
+    "has_history": false,
+    "room_linked": false,
+    "hostel_id": "HOSTEL_C",
+    "starting_cart": [ { "sku_id": "maggi_4pack", "qty": 1 }, { "sku_id": "cadbury_chocobakes", "qty": 1 } ]
+  }
+]

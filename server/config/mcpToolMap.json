@@ -1,0 +1,13 @@
+{
+  "_note": "Internal tool names used in the trace and business logic -> real Swiggy Builders Club tool names. real_name is TBD until verified against the Builders Club reference docs.",
+  "tools": {
+    "get_nearby_dark_store_inventory": { "server": "Instamart", "real_name": "TBD" },
+    "get_product_details": { "server": "Instamart", "real_name": "TBD" },
+    "get_purchase_history": { "server": "Instamart", "real_name": "TBD (Builders Club docs list a 'your_go_to_items' reference page; verify fit)" },
+    "search_recent_signals": { "server": "Food", "real_name": "TBD" },
+    "get_hostel_and_groupmate_priors": { "server": "Instamart", "real_name": "TBD (no Swiggy equivalent; RestockIQ-specific aggregate)" },
+    "filter_items_by_depletion_gap": { "server": "Instamart", "real_name": "TBD (computed locally)" },
+    "run_ad_auction": { "server": "Scenes", "real_name": "TBD (computed locally)" },
+    "compute_pnl": { "server": "Instamart", "real_name": "TBD (computed locally)" }
+  }
+}

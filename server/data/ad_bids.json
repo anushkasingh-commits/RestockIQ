@@ -1,0 +1,5 @@
+[
+  { "auction_name": "Vaseline Petroleum Jelly (42g)", "sku_id": "vaseline_42g", "trigger_type": "depletion", "category": "personal_care", "bid": 15.00, "reserve_cpc": 12.50 },
+  { "auction_name": "Maybelline Kajal", "sku_id": "maybelline_kajal", "trigger_type": "affinity", "category": "eye_makeup", "bid": 14.00, "reserve_cpc": 10.00 },
+  { "auction_name": "Generic Energy Drink", "sku_id": "energy_drink", "trigger_type": "depletion", "category": "beverages", "bid": 18.00, "reserve_cpc": 12.00 }
+]

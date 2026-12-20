@@ -1,0 +1,19 @@
+{
+  "_status": "Illustrative — verify before pitching.",
+  "items": [
+    { "key": "free_delivery_threshold", "label": "Free-delivery threshold", "value": 199, "unit": "INR", "source": "assumption", "verified": false },
+    { "key": "delivery_fee", "label": "Delivery fee (below threshold)", "value": 45, "unit": "INR", "source": "assumption", "verified": false },
+    { "key": "platform_fee", "label": "Platform fee (always charged)", "value": 14.99, "unit": "INR", "source": "assumption", "verified": false },
+    { "key": "fulfilment_base", "label": "Fulfilment cost base", "value": 42, "unit": "INR", "source": "assumption", "verified": false },
+    { "key": "fulfilment_per_extra_item", "label": "Fulfilment cost per extra item", "value": 3, "unit": "INR", "source": "assumption", "verified": false },
+    { "key": "contribution_target", "label": "Swiggy break-even contribution target per order", "value": 30, "unit": "INR", "source": "assumption", "verified": false },
+    { "key": "private_label_retention_multiplier", "label": "Private-label 12-month retention multiplier", "value": 2.5, "unit": "x", "source": "Strategy PDF (Swiggy Hackathon Strategy), citing internal sample data; not independently verified", "verified": false },
+    { "key": "ad_margin", "label": "Ad margin on sponsored placements", "value": 0.92, "unit": "ratio", "source": "Strategy PDF: on-platform ads carry 90–95% margins (midpoint used)", "verified": false },
+    { "key": "ad_cpc_floor", "label": "Second-price auction floor", "value": 5, "unit": "INR", "source": "assumption", "verified": false },
+    { "key": "depletion_threshold", "label": "Replenishment candidate threshold (depletion ratio)", "value": 0.85, "unit": "ratio", "source": "assumption", "verified": false },
+    { "key": "snooze_days", "label": "Snooze / Already-have-it hide window", "value": 14, "unit": "days", "source": "assumption", "verified": false },
+    { "key": "swiggy_instamart_adj_ebitda_margin_fy26", "label": "Instamart Adjusted EBITDA margin, FY25–26", "value": -0.123, "unit": "ratio of GOV", "source": "Strategy PDF citing analyst reports; not verified", "verified": false },
+    { "key": "overbuying_share", "label": "Students admitting to overbuying to hit free-delivery threshold", "value": 0.742, "unit": "share", "source": "Strategy PDF citing a student survey; not verified", "verified": false },
+    { "key": "post_purchase_regret_share", "label": "Post-purchase regret from padded carts", "value": 0.40, "unit": "share", "source": "Strategy PDF; not verified", "verified": false }
+  ]
+}
